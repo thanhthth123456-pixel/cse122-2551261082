@@ -36,5 +36,5 @@ Mở trực tiếp tệp `ex18/index.html` bằng trình duyệt. Trong Visual S
 <img src="images/screenshot.png" alt="Ảnh mô tả bài 18" width="750" loading="lazy">
 ## Tác giả
 
-- Mã sinh viên: `2551261083`
+- Mã sinh viên: `2551261082`
 - Họ tên: Lê Xuân Thành
