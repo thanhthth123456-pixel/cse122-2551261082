@@ -69,7 +69,7 @@ dùng Bootstrap qua CDN nên cần kết nối Internet để tải thư viện.
 - CSS3 (CSS variables, Flexbox, scroll-snap, media query)
 - JavaScript thuần (điều khiển carousel và tab)
 - Bootstrap 6 (qua CDN)
-
+'
 ## Ảnh mô tả bài 28
 
 <img src="images/screenshot.png" alt="Ảnh mô tả bài 28" width="655" loading="lazy">
