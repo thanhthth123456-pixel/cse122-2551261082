@@ -60,4 +60,4 @@ Code có thể dùng Live Server, không cần cài đặt máy chủ riêng.
 ## Tác giả
 
 - Mã sinh viên: `2551261082` 
-- Họ tên: Lê Xuân Thành
+- Họ tên: Lê Xuân Thành.
