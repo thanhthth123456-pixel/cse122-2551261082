@@ -1,0 +1,64 @@
+# CSE122 - Bài tập HTML/CSS
+
+Repository chứa các bài tập thực hành HTML/CSS của môn CSE122.
+
+## Tác giả
+
+- Họ tên: Lê Xuân Thành
+- Mã sinh viên: `2551261082`
+- GitHub: [@thanhthth123456-pixel][https://github.com/thanhthth123456-pixel]
+
+## Cấu trúc thư mục
+
+```text
+cse122-2551260999/
+├── ex01/    # Bài 01: Trang thơ "Bốn mùa"
+├── ex02/
+├── ex03/
+├── ...
+└── ex30/
+```
+
+Mỗi thư mục `exXX/` là một bài tập riêng, thường gồm `index.html`,
+thư mục `css/` chứa tệp định dạng và `README.md` mô tả bài tập đó.
+
+## Bài 01: Trang thơ "Bốn mùa"
+
+Trang thơ được xây dựng bằng HTML5 và CSS3 thuần, không dùng thư viện ngoài:
+
+- Khung thơ rộng tối đa 640px, nền `#FFFDE7`, viền `1px solid #9E9E9E`
+- Tiêu đề nền `#FFD9E6`, chữ `#D40000`, in đậm và căn giữa
+- Khổ 1 và khổ 3 màu xanh `#0033CC`, khổ 2 màu đỏ `#D40000`
+- Đường kẻ ngang rộng 55%, màu xanh đồng bộ với màu chữ
+- Giao diện responsive, hiển thị tốt trên màn hình điện thoại
+
+Chi tiết xem tại [`ex01/README.md`](ex01/README.md).
+
+## Các bài đã rà soát và bổ sung tài liệu
+
+- [Bài 06: Các món ngon Hà Nội](ex06/README.md) — bảng danh sách món ăn,
+  bố cục Grid hai cột, responsive một cột trên điện thoại
+- [Bài 07: Khuyến mãi dầu gội Double Rich](ex07/README.md) — trang quảng
+  cáo hai cột ngăn bởi đường kẻ dọc, ảnh sản phẩm nổi trong cột
+- [Bài 28: Khám phá điểm đến](ex28/README.md) — carousel ảnh scroll-snap
+  và tab hành trình điều khiển bằng JavaScript, hỗ trợ bàn phím
+- [Bài 05: Công ty Hoa tươi Nhân Ái](ex05/README.md) — bố cục Grid hai
+  cột, danh sách square/circle, responsive và giao diện tối
+- [Bài 10: Biểu mẫu liên hệ khách hàng](ex10/README.md) — form HTML5
+  hai cột, trạng thái focus và `:user-invalid`, giao diện tối
+- [Bài 27: Danh lam thắng cảnh](ex27/README.md) — Card, Dialog và
+  Accordion, đóng hộp thoại bằng phím Esc hoặc bấm ra ngoài
+
+## Cách chạy
+
+Mở trực tiếp tệp `index.html` trong thư mục bài tập bằng trình duyệt,
+hoặc dùng Live Server trong Visual Studio Code. Không cần cài đặt
+máy chủ hay thư viện bổ sung.
+
+Ví dụ, để xem Bài 01, mở tệp `ex01/index.html`.
+
+## Công nghệ sử dụng
+
+- HTML5
+- CSS3
+
