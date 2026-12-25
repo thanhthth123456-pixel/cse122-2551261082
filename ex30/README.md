@@ -19,7 +19,7 @@ ex30/
 
 ## Cách chạy
 
-Mở trực tiếp tệp `ex30/index.html` bằng trình duyệt. Trong Visual Studio Code có thể dùng Live Server, không cần cài đặt máy chủ riêng..
+Mở trực tiếp tệp `ex30/index.html` bằng trình duyệt. Trong Visual Studio Code có thể dùng Live Server, không cần cài đặt máy chủ riêng.
 
 ## Công nghệ sử dụng
 
