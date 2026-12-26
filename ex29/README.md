@@ -35,7 +35,7 @@ Mở trực tiếp tệp `ex29/index.html` bằng trình duyệt. Trong Visual S
 - Bố cục Flexbox
 - Thiết kế Responsive
 - Hiệu ứng hover
-
+'''
 ## Ảnh mô tả bài 29
 <img src="images/screenshot.png" alt="Ảnh mô tả bài 29" width="652" loading="lazy">
 ## Tác giả
