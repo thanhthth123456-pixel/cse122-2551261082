@@ -17,7 +17,7 @@ ex29/
 │   └── script.js
 └── images/
     └── screenshot.png
-```
+
 
 ## Cách chạy
 
